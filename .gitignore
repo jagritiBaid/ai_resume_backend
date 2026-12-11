@@ -40,3 +40,10 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Logs
+
+# Claude
+claude.md
+CLAUDE.md
+.claude/
